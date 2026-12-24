@@ -272,11 +272,11 @@ The application can also be adapted to other compatible Linux or Windows environ
 
 ### **1. Clone the repository**
 
-Replace the placeholder with the actual repository URL after the GitHub repository has been created.
+Clone the public repository:
 
 ```
-git clone <REPOSITORY_URL>
-cd LungBioAI
+git clone https://github.com/AminMosallanejad339/LungBioAI_Lung_Cancer_Biomarker_Intelligence.git
+cd LungBioAI_Lung_Cancer_Biomarker_Intelligence
 ```
 
 ### **2. Create and activate a Conda environment**
@@ -306,11 +306,21 @@ plotly==6.9.0
 
 ### **4. Configure NCBI contact information**
 
-The PubMed module currently contains a placeholder email address.
+Configure your NCBI contact email through the `NCBI_EMAIL` environment variable. The application does not require a personal email address to be hard-coded in source files. NCBI recommends identifying your application and providing contact information when using E-utilities.
 
-Before using the application for regular research retrieval, configure a valid contact email in the PubMed module. NCBI recommends providing contact information when using its E-utilities.
+Linux / WSL:
 
-Do not publish private credentials or personal configuration values.
+```
+export NCBI_EMAIL="your_email@example.com"
+```
+
+PowerShell:
+
+```
+$env:NCBI_EMAIL = "your_email@example.com"
+```
+
+If you have an NCBI API key, set it through `NCBI_API_KEY` in the same way. Never commit real email credentials or API keys to the repository.
 
 ## **Ollama Configuration**
 
@@ -357,7 +367,7 @@ The model must be available and the Ollama service must be running before starti
 Activate the project environment:
 
 ```
-conda activate data
+conda activate lungbioai
 ```
 
 Navigate to the project directory:
@@ -554,5 +564,9 @@ The MIT License applies to this project's code. Third-party software, language m
 
 **Amin Mosallanejad**
 
+GitHub: [AminMosallanejad339](https://github.com/AminMosallanejad339)
 
 
+## Disclaimer
+
+LungBioAI is intended for research and educational use. It does not provide medical advice, clinical diagnosis, or treatment recommendations. All extracted information must be independently reviewed by qualified researchers before scientific or clinical use.
