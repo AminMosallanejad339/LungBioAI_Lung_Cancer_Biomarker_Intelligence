@@ -146,10 +146,6 @@ if result:
 
     if result["errors"]:
         st.subheader("Processing Errors")
-        st.dataframe(
-            pd.DataFrame(result["errors"]),
-            width="stretch",
-            hide_index=True,
-        )
+        st.json(result["errors"], expanded=False)
 
     st.success(f"Results saved to: {st.session_state['extraction_path']}")
