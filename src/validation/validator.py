@@ -139,7 +139,7 @@ def validate_extraction(extraction):
                     else "duplicate" if duplicate
                     else "valid"
                 ),
-                "is_valid": result["is_valid"],
+                "is_valid": is_valid,
                 "is_duplicate": duplicate,
                 "issues": result["issues"],
             })
