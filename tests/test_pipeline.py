@@ -188,6 +188,7 @@ class TestValidation(unittest.TestCase):
         self.assertEqual(result["total_records"], 2)
         self.assertEqual(result["valid_records"], 1)
         self.assertEqual(result["duplicate_records"], 1)
+        self.assertFalse(result["records"][1]["is_valid"])
 
 
 if __name__ == "__main__":
