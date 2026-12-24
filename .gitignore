@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local databases
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+*.db-journal
+
+# Raw and processed research data
+data/raw/*
+data/processed/*
+
+# Preserve directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model files
+models/*.gguf
+models/*.bin
+models/*.safetensors
+models/*.pt
+models/*.pth
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Backup files
+*.backup
+*.backup*
+*.old
+*.orig
+
+# Local database backups
+*.db.backup
+*.sqlite.backup

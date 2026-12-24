@@ -1,0 +1,5 @@
+streamlit==1.60.0
+pandas==2.2.3
+requests==2.34.2
+biopython==1.88
+plotly==6.9.0
