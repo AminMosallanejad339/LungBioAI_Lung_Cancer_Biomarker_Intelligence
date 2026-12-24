@@ -481,7 +481,7 @@ Compile-check the application and source code:
 python -m compileall -q app.py pages src tests
 ```
 
-The current development test suite contains 19 tests covering pipeline and database functionality.
+The current development test suite contains 20 tests covering pipeline and database functionality.
 
 ## **Reproducibility**
 
@@ -512,7 +512,7 @@ The following values describe one local development dataset and are not benchmar
 | Valid biomarker records               | 22             |
 | Invalid biomarker records             | 2              |
 | Articles with no identified biomarker | 1              |
-| Automated tests passed                | 19             |
+| Automated tests passed                | 20             |
 
 These values are a development snapshot. They may change when new articles are retrieved, extraction is repeated, or validation rules are updated.
 
