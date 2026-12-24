@@ -1,6 +1,7 @@
 # LungBioAI
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25614100.svg)](https://doi.org/10.5281/zenodo.25614100)
+
 ## Automated and Structured Extraction of Biomarkers from PubMed Using E-utilities and LLM: A Reproducible Pipeline
 
 **LungBioAI – Lung Cancer Biomarker Intelligence Platform** is a modular research platform for retrieving lung cancer publications from PubMed, extracting biomarker-related information using a locally hosted Large Language Model (LLM), validating extracted records, storing structured data in SQLite, and exploring results through an interactive dashboard.
@@ -331,7 +332,7 @@ LungBioAI uses Ollama to run the language model locally.
 
 Install Ollama from:
 
-[https://ollama.com/](https://ollama.com/?utm_source=chatgpt.com)
+[https://ollama.com/](https://ollama.com/)
 
 Download the default model:
 
@@ -391,7 +392,7 @@ env -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY \
 
 Open the application in a browser:
 
-[http://localhost:8503](http://localhost:8503?utm_source=chatgpt.com)
+[http://localhost:8503](http://localhost:8503)
 
 Keep the terminal running while using the dashboard.
 
