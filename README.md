@@ -1,4 +1,6 @@
 # LungBioAI
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25614100.svg)](https://doi.org/10.5281/zenodo.25614100)
 ## Automated and Structured Extraction of Biomarkers from PubMed Using E-utilities and LLM: A Reproducible Pipeline
 
 **LungBioAI – Lung Cancer Biomarker Intelligence Platform** is a modular research platform for retrieving lung cancer publications from PubMed, extracting biomarker-related information using a locally hosted Large Language Model (LLM), validating extracted records, storing structured data in SQLite, and exploring results through an interactive dashboard.
@@ -30,6 +32,7 @@ The project is designed to support a reproducible and traceable workflow for bio
 - [Future Development](#future-development)
 - [Data Privacy](#data-privacy)
 - [License](#license)
+- [Citation](#citation)
 - [Author](#author)
 - [Disclaimer](#disclaimer)
 
@@ -373,7 +376,7 @@ conda activate lungbioai
 Navigate to the project directory:
 
 ```
-cd ~/projects/LungBioAI
+cd ~/projects/LungBioAI_Lung_Cancer_Biomarker_Intelligence
 ```
 
 Start the Streamlit application:
@@ -559,6 +562,14 @@ API credentials, private configuration, and local research data should not be co
 This project is distributed under the MIT License. See the LICENSE file for details.
 
 The MIT License applies to this project's code. Third-party software, language models, dependencies, and external datasets remain subject to their respective licenses and terms of use.
+
+## Citation
+
+Please cite the archived v1.0.0 release as:
+
+> Mosallanejad, A. (2026). *LungBioAI: AI-Powered Lung Cancer Biomarker Discovery and Literature Intelligence Platform* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25614100
+
+The DOI above identifies the archived v1.0.0 release. Later software releases may receive their own version-specific DOIs.
 
 ## **Author**
 
