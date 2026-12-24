@@ -8,13 +8,12 @@ and retrieve matching PubMed identifiers (PMIDs).
 
 from datetime import datetime, timezone
 from typing import Any
+import os
 
 import requests
-from Bio import Entrez
 
 
 # NCBI configuration
-Entrez.email = "mosallanejadamin1400@gmail.com"
 TOOL_NAME = "LungBioAI"
 BASE_URL = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 
@@ -78,8 +77,14 @@ def search_pubmed(
         "sort": sort,
         "retmode": "json",
         "tool": TOOL_NAME,
-        "email": Entrez.email,
     }
+
+    email = os.getenv("NCBI_EMAIL")
+    api_key = os.getenv("NCBI_API_KEY")
+    if email:
+        params["email"] = email
+    if api_key:
+        params["api_key"] = api_key
 
     try:
         response = requests.get(
