@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25614100.svg)](https://doi.org/10.5281/zenodo.25614100)
 
+![1](C:\Users\mosal\Desktop\1.png)
+
 ## Automated and Structured Extraction of Biomarkers from PubMed Using E-utilities and LLM: A Reproducible Pipeline
 
 **LungBioAI – Lung Cancer Biomarker Intelligence Platform** is a modular research platform for retrieving lung cancer publications from PubMed, extracting biomarker-related information using a locally hosted Large Language Model (LLM), validating extracted records, storing structured data in SQLite, and exploring results through an interactive dashboard.
