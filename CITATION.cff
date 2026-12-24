@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use LungBioAI in your research, please cite the archived software release."
+title: "LungBioAI: AI-Powered Lung Cancer Biomarker Discovery and Literature Intelligence Platform"
+type: software
+authors:
+  - family-names: Mosallanejad
+    given-names: Amin
+version: 1.0.0
+date-released: 2026-12-25
+doi: 10.5281/zenodo.25614100
+url: https://github.com/AminMosallanejad339/LungBioAI_Lung_Cancer_Biomarker_Intelligence
+license: MIT
+keywords:
+  - lung cancer
+  - biomarker discovery
+  - biomedical text mining
+  - PubMed
+  - large language models
+  - bioinformatics
+  - reproducible research

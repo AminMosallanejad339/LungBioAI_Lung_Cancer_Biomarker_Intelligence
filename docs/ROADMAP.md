@@ -283,7 +283,7 @@ Reports should include search parameters, retrieval dates, model information, an
 | Database              | SQLite                       |
 | Database interface    | Python sqlite3 initially     |
 | Visualization         | Plotly                       |
-| Testing               | pytest                       |
+| Testing               | Python unittest              |
 | Version control       | Git                          |
 | Repository hosting    | GitHub                       |
 
@@ -482,7 +482,7 @@ Tasks:
 
 - Implement CSV export.
 - Implement JSON export.
-- Implement Excel export.
+- Implement Excel export (planned; not available in the current release).
 - Generate Markdown reports.
 - Include reproducibility metadata.
 - Document data limitations.

@@ -1,4 +1,7 @@
 # LungBioAI
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25614100.svg)](https://doi.org/10.5281/zenodo.25614100)
+
 ## Automated and Structured Extraction of Biomarkers from PubMed Using E-utilities and LLM: A Reproducible Pipeline
 
 **LungBioAI – Lung Cancer Biomarker Intelligence Platform** is a modular research platform for retrieving lung cancer publications from PubMed, extracting biomarker-related information using a locally hosted Large Language Model (LLM), validating extracted records, storing structured data in SQLite, and exploring results through an interactive dashboard.
@@ -30,6 +33,7 @@ The project is designed to support a reproducible and traceable workflow for bio
 - [Future Development](#future-development)
 - [Data Privacy](#data-privacy)
 - [License](#license)
+- [Citation](#citation)
 - [Author](#author)
 - [Disclaimer](#disclaimer)
 
@@ -272,11 +276,11 @@ The application can also be adapted to other compatible Linux or Windows environ
 
 ### **1. Clone the repository**
 
-Replace the placeholder with the actual repository URL after the GitHub repository has been created.
+Clone the public repository:
 
 ```
-git clone <REPOSITORY_URL>
-cd LungBioAI
+git clone https://github.com/AminMosallanejad339/LungBioAI_Lung_Cancer_Biomarker_Intelligence.git
+cd LungBioAI_Lung_Cancer_Biomarker_Intelligence
 ```
 
 ### **2. Create and activate a Conda environment**
@@ -306,11 +310,21 @@ plotly==6.9.0
 
 ### **4. Configure NCBI contact information**
 
-The PubMed module currently contains a placeholder email address.
+Configure your NCBI contact email through the `NCBI_EMAIL` environment variable. The application does not require a personal email address to be hard-coded in source files. NCBI recommends identifying your application and providing contact information when using E-utilities.
 
-Before using the application for regular research retrieval, configure a valid contact email in the PubMed module. NCBI recommends providing contact information when using its E-utilities.
+Linux / WSL:
 
-Do not publish private credentials or personal configuration values.
+```
+export NCBI_EMAIL="your_email@example.com"
+```
+
+PowerShell:
+
+```
+$env:NCBI_EMAIL = "your_email@example.com"
+```
+
+If you have an NCBI API key, set it through `NCBI_API_KEY` in the same way. Never commit real email credentials or API keys to the repository.
 
 ## **Ollama Configuration**
 
@@ -318,7 +332,7 @@ LungBioAI uses Ollama to run the language model locally.
 
 Install Ollama from:
 
-[https://ollama.com/](https://ollama.com/?utm_source=chatgpt.com)
+[https://ollama.com/](https://ollama.com/)
 
 Download the default model:
 
@@ -357,13 +371,13 @@ The model must be available and the Ollama service must be running before starti
 Activate the project environment:
 
 ```
-conda activate data
+conda activate lungbioai
 ```
 
 Navigate to the project directory:
 
 ```
-cd ~/projects/LungBioAI
+cd ~/projects/LungBioAI_Lung_Cancer_Biomarker_Intelligence
 ```
 
 Start the Streamlit application:
@@ -378,7 +392,7 @@ env -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY \
 
 Open the application in a browser:
 
-[http://localhost:8503](http://localhost:8503?utm_source=chatgpt.com)
+[http://localhost:8503](http://localhost:8503)
 
 Keep the terminal running while using the dashboard.
 
@@ -471,7 +485,7 @@ Compile-check the application and source code:
 python -m compileall -q app.py pages src tests
 ```
 
-The current development test suite contains 19 tests covering pipeline and database functionality.
+The current development test suite contains 20 tests covering pipeline and database functionality.
 
 ## **Reproducibility**
 
@@ -502,7 +516,7 @@ The following values describe one local development dataset and are not benchmar
 | Valid biomarker records               | 22             |
 | Invalid biomarker records             | 2              |
 | Articles with no identified biomarker | 1              |
-| Automated tests passed                | 19             |
+| Automated tests passed                | 20             |
 
 These values are a development snapshot. They may change when new articles are retrieved, extraction is repeated, or validation rules are updated.
 
@@ -550,9 +564,21 @@ This project is distributed under the MIT License. See the LICENSE file for deta
 
 The MIT License applies to this project's code. Third-party software, language models, dependencies, and external datasets remain subject to their respective licenses and terms of use.
 
+## Citation
+
+Please cite the archived v1.0.0 release as:
+
+> Mosallanejad, A. (2026). *LungBioAI: AI-Powered Lung Cancer Biomarker Discovery and Literature Intelligence Platform* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25614100
+
+The DOI above identifies the archived v1.0.0 release. Later software releases may receive their own version-specific DOIs.
+
 ## **Author**
 
 **Amin Mosallanejad**
 
+GitHub: [AminMosallanejad339](https://github.com/AminMosallanejad339)
 
 
+## Disclaimer
+
+LungBioAI is intended for research and educational use. It does not provide medical advice, clinical diagnosis, or treatment recommendations. All extracted information must be independently reviewed by qualified researchers before scientific or clinical use.

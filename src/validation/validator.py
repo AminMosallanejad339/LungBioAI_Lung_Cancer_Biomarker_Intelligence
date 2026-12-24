@@ -52,7 +52,7 @@ def validate_biomarker(biomarker, abstract=""):
             "Source abstract is missing; evidence grounding could not be checked."
         )
     elif normalize_text(evidence) not in normalize_text(abstract):
-        issues.append("Evidence was not found verbatim in the abstract.")
+        issues.append("Evidence was not found in the abstract after whitespace normalization.")
 
     return {
         "is_valid": len(issues) == 0,
@@ -139,7 +139,7 @@ def validate_extraction(extraction):
                     else "duplicate" if duplicate
                     else "valid"
                 ),
-                "is_valid": result["is_valid"],
+                "is_valid": is_valid,
                 "is_duplicate": duplicate,
                 "issues": result["issues"],
             })
